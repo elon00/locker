@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms locker_reentrancy_blocked
+#print axioms locker_underpaid_rejected
+#print axioms locker_zero_owner_rejected
+#print axioms locker_mint_preserves_cap
+#print axioms locker_mint_conserves_supply_diff
+end LeanVerify
